@@ -1,0 +1,22 @@
+{
+  "english": {
+    "test_samples": 14800,
+    "test_classes_present": 19,
+    "output_classes": 26,
+    "top_1_accuracy": 0.908581081081081,
+    "top_3_accuracy": 0.9869594594594595,
+    "test_loss": 0.2695402204990387,
+    "balanced_accuracy": 0.9105263157894737,
+    "model_parameters": 227098
+  },
+  "bulgarian": {
+    "test_samples": 8645,
+    "test_classes_present": 30,
+    "output_classes": 30,
+    "top_1_accuracy": 0.9602082128397917,
+    "top_3_accuracy": 0.9932909196067091,
+    "test_loss": 0.12625153362751007,
+    "balanced_accuracy": 0.9586839693913116,
+    "model_parameters": 227614
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "test_samples": 8645,
+  "test_classes_present": 30,
+  "output_classes": 30,
+  "top_1_accuracy": 0.9602082128397917,
+  "top_3_accuracy": 0.9932909196067091,
+  "test_loss": 0.12625153362751007,
+  "balanced_accuracy": 0.9586839693913116,
+  "model_parameters": 227614
+}

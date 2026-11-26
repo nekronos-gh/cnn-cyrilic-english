@@ -39,6 +39,10 @@ runs/
 *.pt
 *.pth
 *.onnx
+*.keras
+
+# Local training environment
+.venv-cv/
 
 # Temporary files
 *.log
